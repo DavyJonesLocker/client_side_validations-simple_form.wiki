@@ -14,7 +14,7 @@ ClientSideValidations.formBuilders['SimpleForm::FormBuilder'].wrappers.horizonta
   remove: (element, settings) ->
     wrapper = element.closest("#{settings.wrapper_tag}.#{settings.wrapper_class.replace(/\ /g, '.')}.#{settings.wrapper_error_class}")
     errorWrapper = element.closest("#{settings.wrapper_tag}[class^=\"col-\"]")
-    errorElement = wrapper.find("#{settings.error_tag}.#{settings.error_class.replace(/\ /g, '.')}")
+    errorElement = errorWrapper.find("#{settings.error_tag}.#{settings.error_class.replace(/\ /g, '.')}")
     wrapper.removeClass(settings.wrapper_error_class)
     errorElement.remove()
 ```
