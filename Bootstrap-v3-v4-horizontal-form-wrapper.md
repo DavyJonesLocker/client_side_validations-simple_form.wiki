@@ -1,4 +1,4 @@
-An example wrapper for the horizontal_form in Bootstrap v4
+An example wrapper for the horizontal_form in Bootstrap v4 (also works with v3)
 
 ```coffee
 ClientSideValidations.formBuilders['SimpleForm::FormBuilder'].wrappers.horizontal_form =
